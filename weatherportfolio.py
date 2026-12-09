@@ -3,7 +3,7 @@ import requests
 
 api_key = st.secrets["OPENWEATHER_API_KEY"]
 
-URL = "https://api.openweathermap.org/data/2.5/weather/"
+URL = "https://api.openweathermap.org/data/2.5/weather"
 
 
 st.title("Weather Prediction App")
