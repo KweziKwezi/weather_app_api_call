@@ -39,4 +39,10 @@ if st.button("Search weather"):
 
         else:
             body = response.json()
+            # Temporarily mask the middle of the key so it's safe to read
+            masked_url = response.request.url.replace(api_key, f"{api_key[:4]}...{api_key[-4:]}")
+            st.write("Requested URL:", masked_url)
+            st.write("Is alphanumeric only?:", api_key.isalnum())
+            st.error(f"❌ Error: {body}")
+
             st.error(f"❌ Error: Could not retrieve weather data for '{city_name}'. Check your spelling! {body}")
