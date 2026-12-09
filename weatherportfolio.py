@@ -37,4 +37,5 @@ if st.button("Search weather"):
             st.write(f"Weather Description: {weather_description}")
 
         else:
+            body = response.json()
             st.error(f"❌ Error: Could not retrieve weather data for '{city_name}'. Check your spelling!")
